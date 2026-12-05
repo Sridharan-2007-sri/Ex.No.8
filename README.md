@@ -112,7 +112,8 @@ The generated image is compared with the original reference image using importan
 
 **1. Original Reference Image:**
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0c364e2f-9539-40c0-b3b8-f65d4061b600" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/7abeeb46-576d-404a-be5d-1c7f6b3ef814" />
+
 
 
 **2. Final AI-Generated Image:**
